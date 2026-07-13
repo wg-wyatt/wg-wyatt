@@ -6,7 +6,7 @@
   <tr>
     <!-- Left Column: Headshot -->
     <td width="250" valign="top" style="border: none; padding-right: 20px;">
-      <img src="Media/Headshot.jpg" width="250" style="border-radius: 50%; display: block;">
+      <img src="Media/Headshot.jpg" width="200" style="border-radius: 50%; display: block;">
     </td>
     <!-- Right Column: Text Content -->
     <td valign="top" style="border: none;">
