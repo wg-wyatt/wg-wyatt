@@ -34,13 +34,12 @@ Mechanical design, system architecture, MATLAB analysis, custom electronics, and
 
 ---
 
-### 🌬️ Bio-inspired Robotic Fish
+### 🌬️ [Bio-inspired Robotic Fish](https://github.com/wg-wyatt/Electromechanical-Fish)
 
 *Coming Soon*
 
 Electromechanical fish optimized for hydrodynamic performance using ANSYS Fluent. Developed using additive manufacturing methods for rapid prototyping.
 
-[View Project Repository →](https://github.com/wg-wyatt/Electromechanical-Fish)
 ---
 
 ### 🦑 Biomimetic Squid Propulsion
