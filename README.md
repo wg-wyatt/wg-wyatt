@@ -14,25 +14,6 @@ Throughout my academic and professional experiences, I have worked on multidisci
 
 I am particularly interested in opportunities where mechanical engineering intersects with emerging technologies, rapid prototyping, and real-world system development.
 
-### Education
-
-**Purdue University**
-
-Bachelor of Science in Mechanical Engineering
-
-Minor in Global Engineering Studies
-
-Graduated: May 2026
-
-### Technical Interests
-
-- Robotics
-- Rapid Prototyping
-- Product Development
-- Mechanical Design
-- Embedded Systems
-- Engineering Simulation
-- Design for Manufacturing
 
 ### Resume & Contact
 
@@ -69,6 +50,28 @@ Electromechanical fish optimized for hydrodynamic performance using ANSYS Fluent
 Research and concept development of a soft robotic propulsion mechanism inspired by squid fin locomotion.
 
 ---
+
+## Education
+
+**Purdue University**
+
+Bachelor of Science in Mechanical Engineering
+
+Minor in Global Engineering Studies
+
+Graduated: May 2026
+
+---
+
+## Technical Interests
+
+- Robotics
+- Rapid Prototyping
+- Product Development
+- Mechanical Design
+- Embedded Systems
+- Engineering Simulation
+- Design for Manufacturing
 
 ## Technical Skills
 
