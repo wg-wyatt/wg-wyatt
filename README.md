@@ -40,7 +40,7 @@ Mechanical design, system architecture, MATLAB analysis, custom electronics, and
 
 Electromechanical fish optimized for hydrodynamic performance using ANSYS Fluent. Developed using additive manufacturing methods for rapid prototyping.
 
-
+[View Project Repository →](https://github.com/wg-wyatt/Electromechanical-Fish)
 ---
 
 ### 🦑 Biomimetic Squid Propulsion
