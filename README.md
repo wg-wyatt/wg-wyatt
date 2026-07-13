@@ -8,24 +8,98 @@ Welcome to my engineering portfolio. This GitHub documents multidisciplinary eng
 
 ## About Me
 
-<!-- Write a short introduction here -->
+I am a Mechanical Engineer with a focus on robotics, mechatronics, and product development. My interests lie at the intersection of mechanical design, embedded systems, sensing technologies, and engineering analysis. I enjoy developing complete engineering systems, from early concepts and requirements definition through CAD design, simulation, prototyping, and validation.
+
+Throughout my academic and professional experiences, I have worked on multidisciplinary projects involving robotic platforms, aerospace hardware, computational analysis, and custom electronics. This portfolio serves as a living record of my engineering work, documenting the design decisions, analyses, and problem-solving processes behind each project.
+
+I am particularly interested in opportunities where mechanical engineering intersects with emerging technologies, rapid prototyping, and real-world system development.
 
 ### Education
-<!-- Education -->
+
+**Purdue University**
+
+Bachelor of Science in Mechanical Engineering
+
+Minor in Global Engineering Studies
+
+Graduated: May 2026
+
 ### Technical Interests
-### Resume
-<!-- Resume, LinkedIn, Email -->
+
+- Robotics
+- Rapid Prototyping
+- Product Development
+- Mechanical Design
+- Embedded Systems
+- Engineering Simulation
+- Design for Manufacturing
+
+### Resume & Contact
+
+📄 Resume *(Coming Soon)*
+
+💼 LinkedIn [*(Add Link)*](https://www.linkedin.com/in/wyatt-gay/)
+
+📧 Email [wyatt.m.gay@gmail.com](mailto:wyatt.m.gay@gmail.com)
 ---
 
 ## Featured Projects
 
-<!-- Add project cards or links here -->
+### 🚀 LiDAR Backpack Mapping System
+
+*Coming Soon*
+
+Mechanical design, system architecture, MATLAB analysis, custom electronics, and design for manufacturing for a wearable LiDAR mapping platform.
+
+---
+
+### 🌬️ Biomimetic Fish
+
+*Coming Soon*
+
+Electromechanical fish optimized for hydrodynamic performance using ANSYS Fluent. Developed using additive manufacturing methods for rapid prototyping.
+
+
+---
+
+### 🦑 Biomimetic Squid Propulsion
+
+*Coming Soon*
+
+Research and concept development of a soft robotic propulsion mechanism inspired by squid fin locomotion.
 
 ---
 
 ## Technical Skills
 
-<!-- Group skills by discipline -->
+### Mechanical Engineering
+
+- SolidWorks
+- Siemens NX
+- Siemens Teamcenter for PLM
+- Design for Manufacturing
+- Additive Manufacturing
+- Machining
+
+### Analysis
+
+- MATLAB
+- ANSYS Mechanical
+- Engineering Calculations
+- Excel
+
+### Electronics
+
+- KiCad
+- PCB Design
+- Advanced Packaging for Semiconductor Systems
+- Embedded System Integration
+
+### Programming
+
+- MATLAB
+- Python
+- C++
 
 ---
 
