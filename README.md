@@ -51,46 +51,6 @@ Research and concept development of a soft robotic propulsion mechanism inspired
 
 ---
 
-<table>
-<tr>
-<td width="50%">
-
-### LiDAR Backpack Mapping System
-
-<a href="LINK_TO_REPOSITORY">
-<img src="IMAGE_LINK" width="100%">
-</a>
-
-A wearable LiDAR mapping platform designed for the Purdue Forestry Department. The project integrates mechanical design, motion control, sensing, embedded systems, and manufacturing considerations.
-
-**Skills:**
-- SolidWorks
-- MATLAB
-- KiCad
-- System Integration
-
-</td>
-
-<td width="50%">
-
-### CFD Drag Reduction Study
-
-<a href="LINK_TO_REPOSITORY">
-<img src="IMAGE_LINK" width="100%">
-</a>
-
-Computational fluid dynamics study evaluating aerodynamic design changes and their effect on drag performance.
-
-**Skills:**
-- SolidWorks
-- ANSYS Fluent
-- CFD
-- Engineering Analysis
-
-</td>
-</tr>
-</table>
-
 ## Education
 
 **Purdue University**
