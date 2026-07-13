@@ -1,5 +1,6 @@
 # Wyatt Gay
-
+### Contact & Links
+[📄 Resume (Coming Soon)](#) | [💼 LinkedIn](https://www.linkedin.com/in/wyatt-gay/) | [📧 Email](mailto:wyatt.m.gay@gmail.com)
 
 ## About Me
 
@@ -9,14 +10,6 @@ Throughout my academic and professional experiences, I have worked on multidisci
 
 I am particularly interested in opportunities where mechanical engineering intersects with emerging technologies, rapid prototyping, and real-world system development.
 
-
-### Resume & Contact
-
-📄 Resume *(Coming Soon)*
-
-💼 LinkedIn [*(Add Link)*](https://www.linkedin.com/in/wyatt-gay/)
-
-📧 Email [wyatt.m.gay@gmail.com](mailto:wyatt.m.gay@gmail.com)
 ---
 
 ## Featured Projects
