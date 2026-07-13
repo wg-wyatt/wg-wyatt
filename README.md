@@ -1,6 +1,7 @@
 # Wyatt Gay
-### Contact & Links
-[📄 Resume (Coming Soon)](#) | [💼 LinkedIn](https://www.linkedin.com/in/wyatt-gay/) | [📧 Email](mailto:wyatt.m.gay@gmail.com)
+## Contact & Links
+
+### [📄 Resume](WyattGay_Resume) | [💼 LinkedIn](https://www.linkedin.com/in/wyatt-gay/) | [📧 Email](mailto:wyatt.m.gay@gmail.com)
 
 ## About Me
 
@@ -24,9 +25,13 @@ Mechanical design, system architecture, MATLAB analysis, custom electronics, and
 
 ### 🌬️ [Bio-inspired Robotic Fish](https://github.com/wg-wyatt/Electromechanical-Fish)
 
-*Coming Soon*
+<img src="Media/FullASM_v2.png" align="right" width="280" style="margin-left: 20px; border-radius: 6px;">
 
-Electromechanical fish optimized for hydrodynamic performance using ANSYS Fluent. Developed using additive manufacturing methods for rapid prototyping.
+Electromechanical fish optimized for hydrodynamic performance using ANSYS Fluent. Developed using additive manufacturing methods for rapid prototyping, this platform integrates custom waterproofing, precise weight distribution, and undulating tail control to replicate realistic aquatic locomotion.
+
+**Core Focus:** Mechanical Design | Fluid Dynamics | Additive Manufacturing
+
+<br clear="right"/>
 
 ---
 
