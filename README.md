@@ -34,7 +34,7 @@ Mechanical design, system architecture, MATLAB analysis, custom electronics, and
 
 ---
 
-### 🌬️ Biomimetic Fish
+### 🌬️ Bioinspired Robotic Fish
 
 *Coming Soon*
 
