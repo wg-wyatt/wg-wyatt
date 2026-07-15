@@ -25,11 +25,30 @@
 
 ## Featured Projects
 
-### 🚀 LiDAR Backpack Mapping System
+### 🌲 [Forestry LiDAR Mapping Backpack](https://github.com/wg-wyatt/Forestry-Mapping-Backpack)
 
-*Coming Soon*
+<table border="0">
+  <tr>
+    <td valign="top" style="border: none;">
+      A modular, mobile mechatronic platform designed for high-resolution 3D forest canopy surveying. Developed in collaboration with the Purdue Forestry Department, this system replaces a legacy static mounting setup with an ergonomic, dual-axis rotating scanning platform. By bringing the payload closer to the user's center of mass and introducing a secondary, belt-driven axis of rotation, the system maximizes field comfort while eliminating scanning occlusions.
+      <br><br>
+      <b>Core Focus:</b> Mechanical Design | Mechatronics | Kinematic Simulation | PCB Layout (KiCad)
+    </td>
+    <td valign="top" align="right" width="220" style="border: none; min-width: 220px;">
+      <img src="https://github.com/wg-wyatt/Forestry-Mapping-Backpack/raw/refs/heads/main/Media/Main_Assem_V4.JPG" width="220" alt="Forestry Mapping Backpack"/>
+    </td>
+  </tr>
+</table>
 
-Mechanical design, system architecture, MATLAB analysis, custom electronics, and design for manufacturing for a wearable LiDAR mapping platform.
+<p align="left">
+  📂 <b>Explore the project:</b> 
+  <a href="https://github.com/wg-wyatt/Forestry-Mapping-Backpack"><b>Code & Design Files</b></a> • 
+  <a href="https://github.com/wg-wyatt/Forestry-Mapping-Backpack/tree/main/CAD"><b>3D Assemblies</b></a>
+</p>
+
+---
+
+---
 
 ---
 
