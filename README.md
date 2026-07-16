@@ -1,5 +1,3 @@
-# Wyatt Gay
-
 ## About Me
 
 I am a recent graduate of Purdue University with a degree in Mechanical Engineering. My interests lie at the intersection of mechanical design, mechatronics, and engineering analysis. I enjoy the challenge of developing complete engineering systems, from early concepts and requirements definition through CAD design, simulation, prototyping, and validation. Throughout my academic and professional experiences, I have worked on multidisciplinary projects involving robotic platforms, aerospace hardware, system integration, and custom electronics. 
