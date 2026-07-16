@@ -18,11 +18,11 @@ This portfolio serves as a living record of my engineering work, documenting the
   <tr>
     <td valign="top" style="border: none;">
       A modular, mobile mechatronic platform designed for high-resolution 3D forest canopy surveying. Developed in collaboration with the Purdue Forestry Department, this system replaces a legacy static mounting setup with an ergonomic, dual-axis rotating scanning platform. By bringing the payload closer to the user's center of mass and introducing a secondary, belt-driven axis of rotation, the system maximizes field comfort while eliminating scanning occlusions.
-      <br><br>
+      <br><br><br>
       <b>Core Focus:</b> Mechanical Design | Mechatronics | Kinematic Simulation | PCB Layout (KiCad)
     </td>
-    <td valign="top" align="right" width="220" style="border: none; min-width: 220px;">
-      <img src="https://github.com/wg-wyatt/Forestry-Mapping-Backpack/raw/refs/heads/main/Media/Main_Assem_V4.JPG" width="220" alt="Forestry Mapping Backpack"/>
+    <td valign="top" align="center" width="350" style="border: none; min-width: 220px;">
+      <img src="https://github.com/wg-wyatt/Forestry-Mapping-Backpack/raw/refs/heads/main/Media/Main_Assem_V4.JPG" width="180" alt="Forestry Mapping Backpack"/>
     </td>
   </tr>
 </table>
@@ -40,7 +40,9 @@ This portfolio serves as a living record of my engineering work, documenting the
 
 <img src="Media/FullASM_v2.png" align="right" width="280" style="margin-left: 20px; border-radius: 6px;">
 
-Electromechanical fish optimized for hydrodynamic performance using ANSYS Fluent. Developed using additive manufacturing methods for rapid prototyping, this platform integrates custom waterproofing, precise weight distribution, and undulating tail control to replicate realistic aquatic locomotion.
+Electromechanical fish optimized for hydrodynamic performance using ANSYS Fluent. Developed using additive manufacturing methods for rapid prototyping, this platform integrates custom waterproofing, precise weight distribution, and undulating tail control to replicate realistic aquatic locomotion
+
+<br>
 
 **Core Focus:** Mechanical Design | Fluid Dynamics | Additive Manufacturing
 
