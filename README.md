@@ -17,7 +17,7 @@ This portfolio serves as a living record of my engineering work, documenting the
 <table border="0">
   <tr>
     <td valign="top" style="border: none;">
-      A modular, mobile mechatronic platform designed for high-resolution 3D forest canopy surveying. Developed in collaboration with the Purdue Forestry Department, this system replaces a legacy static mounting setup with an ergonomic, dual-axis rotating scanning platform. By bringing the payload closer to the user's center of mass and introducing a secondary, belt-driven axis of rotation, the system maximizes field comfort while eliminating scanning occlusions.
+      A mobile mechatronic platform engineered for high-resolution 3D forestry vegetation surveying. Developed in collaboration with the Purdue Forestry Department, this project replaces a legacy static-mounting LiDAR setup with a dynamic rotational scanning system for optimized sensing coverage. The system introduces a secondary axis of rotation powered by a custom mechatronic assembly, designed to seamlessly integrate with the department's legacy computing platform handling automated plant recognition.
       <br><br><br>
       <b>Core Focus:</b> Mechanical Design | Mechatronics | Kinematic Simulation | PCB Layout (KiCad)
     </td>
