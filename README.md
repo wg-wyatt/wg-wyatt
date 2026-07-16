@@ -2,20 +2,9 @@
 
 ## About Me
 
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-  <tr>
-    <!-- Left Column: Headshot -->
-    <td width="250" valign="top" style="border: none; padding-right: 20px;">
-      <img src="Media/Headshot.jpg" width="200" style="border-radius: 50%; display: block;">
-    </td>
-    <!-- Right Column: Text Content -->
-    <td valign="top" style="border: none;">
-      <p style="margin-top: 0;">I am a recent graduate of Purdue University with a degree in Mechanical Engineering. My interests lie at the intersection of mechanical design, mechatronics, and engineering analysis. I enjoy the challenge of developing complete engineering systems, from early concepts and requirements definition through CAD design, simulation, prototyping, and validation.</p>
-      <p>Throughout my academic and professional experiences, I have worked on multidisciplinary projects involving robotic platforms, aerospace hardware, system integration, and custom electronics.</p>
-      <p style="margin-bottom: 0;">This portfolio serves as a living record of my engineering work, documenting the design decisions, analyses, and problem-solving processes behind each project. I am particularly interested in opportunities where mechanical engineering intersects with emerging technologies, rapid prototyping, and real-world product development.</p>
-    </td>
-  </tr>
-</table>
+I am a recent graduate of Purdue University with a degree in Mechanical Engineering. My interests lie at the intersection of mechanical design, mechatronics, and engineering analysis. I enjoy the challenge of developing complete engineering systems, from early concepts and requirements definition through CAD design, simulation, prototyping, and validation. Throughout my academic and professional experiences, I have worked on multidisciplinary projects involving robotic platforms, aerospace hardware, system integration, and custom electronics. 
+
+This portfolio serves as a living record of my engineering work, documenting the design decisions, analyses, and problem-solving processes behind each project. I am particularly interested in opportunities where mechanical engineering intersects with emerging technologies, rapid prototyping, and real-world product development.
 
 ### Contact & Links
 
