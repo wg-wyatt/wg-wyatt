@@ -33,9 +33,6 @@ This portfolio serves as a living record of my engineering work, documenting the
   <a href="https://github.com/wg-wyatt/Forestry-Mapping-Backpack/tree/main/CAD"><b>3D Assemblies</b></a>
 </p>
 
----
-
----
 
 ---
 
