@@ -74,7 +74,6 @@ Graduated: May 2026
 - Rapid Prototyping
 - Product Development
 - Mechanical Design
-- Embedded Systems
 - Engineering Simulation
 - Design for Manufacturing
 
