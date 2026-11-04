@@ -18,7 +18,7 @@ This portfolio serves as a living record of my engineering work, documenting the
   <tr>
     <td valign="top" style="border: none;">
       A mobile mechatronic platform engineered for high-resolution 3D forestry vegetation surveying. Developed in collaboration with the Purdue Forestry Department, this project replaces a legacy static-mounting LiDAR setup with a dynamic rotational scanning system for optimized sensing coverage. The system introduces a secondary axis of rotation powered by a custom mechatronic assembly, designed to seamlessly integrate with the department's legacy computing platform handling automated plant recognition.
-      <br><br><br>
+      <br><br><br><br>
       <b>Core Focus:</b> Mechanical Design | Mechatronics | Kinematic Simulation | PCB Layout (KiCad)
     </td>
     <td valign="top" align="center" width="350" style="border: none; min-width: 220px;">
@@ -26,13 +26,6 @@ This portfolio serves as a living record of my engineering work, documenting the
     </td>
   </tr>
 </table>
-
-<p align="left">
-  📂 <b>Explore the project:</b> 
-  <a href="https://github.com/wg-wyatt/Forestry-Mapping-Backpack"><b>Code & Design Files</b></a> • 
-  <a href="https://github.com/wg-wyatt/Forestry-Mapping-Backpack/tree/main/CAD"><b>3D Assemblies</b></a>
-</p>
-
 
 ---
 
