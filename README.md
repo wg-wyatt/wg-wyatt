@@ -43,11 +43,19 @@ Electromechanical fish optimized for hydrodynamic performance using ANSYS Fluent
 
 ---
 
-### 🦑 Biomimetic Squid Propulsion
+### 🦑 Biomimetic Cuttlefish Propulsion
 
 *Coming Soon*
 
-Research and concept development of a soft robotic propulsion mechanism inspired by squid fin locomotion.
+Research and concept development of a soft robotic propulsion mechanism inspired by cuttlefish fin locomotion.
+
+---
+
+### CyberDeck
+
+*Coming Soon*
+
+Research and concept development of a cyberdeck developed from repurposed components used to interface with prototype electronics.
 
 ---
 
